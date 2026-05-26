@@ -18,6 +18,10 @@ The active DAG file is:
 airflow_data/dags/ecommerce_sales_pipeline.py
 ```
 
+## Airflow DAG Success
+
+![Airflow DAG Success](assets/dag.png)
+
 ## What The DAG Does
 
 - Reads source sales data from `/tmp/source_data/sales_data.csv`.
