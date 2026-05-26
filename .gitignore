@@ -1,0 +1,20 @@
+# Airflow runtime files
+airflow_data/logs/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+
+# Backup files
+*.bak
+
+# Airflow local runtime
+airflow-webserver.pid
